@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "背景顏色切換器",
+  "version": "1.0",
+  "description": "版本 1.0：只有標題",
+  "permissions": ["scripting", "activeTab"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": "icon.png"
+  }
+}
